@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | My Cool Page</title>
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #020617;
+      --primary: #38bdf8;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 900px;
+      padding: 3rem;
+      background: rgba(2, 6, 23, 0.8);
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, #38bdf8, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(56, 189, 248, 0.2);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: var(--primary);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Hello, World 👋</h1>
+    <p>
+      Welcome to my cool static webpage. This page is built using pure HTML and CSS,
+      designed to be clean, modern, and responsive. Perfect for landing pages,
+      personal sites, or server test pages.
+    </p>
+
+    <div class="features">
+      <div class="card">
+        <h3>⚡ Fast</h3>
+        <p>No frameworks, no dependencies — loads instantly.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎨 Modern UI</h3>
+        <p>Dark theme with smooth animations and gradients.</p>
+      </div>
+
+      <div class="card">
+        <h3>📱 Responsive</h3>
+        <p>Looks great on mobile, tablet, and desktop.</p>
+      </div>
+
+      <div class="card">
+        <h3>🚀 Deploy Anywhere</h3>
+        <p>Works perfectly with Nginx, Apache, or S3.</p>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 • Built with ❤️ using HTML & CSS
+    </footer>
+  </div>
+</body>
+</html>
+

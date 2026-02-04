@@ -1,0 +1,12 @@
+---
+- name: Date play
+  hosts: servers
+  gather_facts: no
+
+  tasks:
+    - name: show date
+      command: date
+
+    - name: show uptime
+      command: uptime
+
